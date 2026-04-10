@@ -5,3 +5,4 @@ Texto desde rama 1
 Texto en main
 
 Texto diferente en main
+Texto cambiado en conflicto
