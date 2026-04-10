@@ -4,4 +4,4 @@ Texto desde rama 1
 
 Texto en main
 
-Texto desde rama 2
+Texto cambiado en conflicto
