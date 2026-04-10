@@ -1,3 +1,7 @@
 Prueba merge.
 
 Texto desde rama 1
+
+Texto en main
+
+Texto desde rama 2
